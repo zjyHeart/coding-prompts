@@ -1,6 +1,6 @@
 # 🧰 Coding 常用 Prompt 模板（即用即复制）
 
-> 定位：专门针对 Coding / 工程开发场景。已整合本机复盘模板与 [分享10个我最近指挥Agent最爱用的Prompt](https://mp.weixin.qq.com/s/SD5q9kVK5gXyTHVQjNPnoA)（去重合并，保留可直接复制版）。
+> 个人 Coding Prompt 自我记录，定期复盘更新。内容整理自日常开发复盘与 [分享10个我最近指挥Agent最爱用的Prompt](https://mp.weixin.qq.com/s/SD5q9kVK5gXyTHVQjNPnoA)（去重合并，留作自用查阅）。
 
 ## 场景速查
 
