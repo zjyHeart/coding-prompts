@@ -2,7 +2,7 @@
 
 [English](README.en.md) · [AI 协作与工程开发原则](PRINCIPLES.md)
 
-> 个人 Coding Prompt 自我记录，定期复盘更新。内容整理自日常开发复盘与 [分享10个我最近指挥Agent最爱用的Prompt](https://mp.weixin.qq.com/s/SD5q9kVK5gXyTHVQjNPnoA)（去重合并，留作自用查阅）。
+> 个人 Coding Prompt 自我记录，定期复盘更新。内容整理自日常开发复盘与《分享10个我最近指挥Agent最爱用的Prompt》（去重合并，留作自用查阅）。
 
 ## 场景速查
 

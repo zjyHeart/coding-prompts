@@ -2,7 +2,7 @@
 
 [中文](README.md) · [AI Collaboration & Engineering Principles](PRINCIPLES.en.md)
 
-> Personal notes on coding prompts, updated periodically through retrospectives. Synthesized from personal development retrospectives and [10 Prompts I Love Using Most to Direct Coding Agents (Chinese)](https://mp.weixin.qq.com/s/SD5q9kVK5gXyTHVQjNPnoA) — deduplicated and kept in ready-to-copy form.
+> Personal notes on coding prompts, updated periodically through retrospectives. Synthesized from personal development retrospectives and *10 Prompts I Love Using Most to Direct Coding Agents* (Chinese) — deduplicated and kept in ready-to-copy form.
 
 ## Quick Lookup
 
