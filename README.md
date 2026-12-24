@@ -1,6 +1,6 @@
 # 🧰 Coding 常用 Prompt 模板（即用即复制）
 
-[English](README.en.md) · [AI 协作与工程开发原则](PRINCIPLES.md)
+[English](README.en.md) · [AI 协作与工程开发原则](PRINCIPLES.md) · [AI 编程：能力激活与工程闭环](COMPLEX_TASKS.md)
 
 > 个人 Coding Prompt 自我记录，定期复盘更新。内容整理自日常开发复盘与《分享10个我最近指挥Agent最爱用的Prompt》（去重合并，留作自用查阅）。
 

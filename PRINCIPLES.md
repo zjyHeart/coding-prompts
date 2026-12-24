@@ -1,6 +1,6 @@
 # 📌 AI 协作与工程开发原则（长期沉淀）
 
-[English](PRINCIPLES.en.md) · [Coding 常用 Prompt 模板](README.md)
+[English](PRINCIPLES.en.md) · [Coding 常用 Prompt 模板](README.md) · [AI 编程：能力激活与工程闭环](COMPLEX_TASKS.md)
 
 > 个人自我记录，定期复盘更新。来源：2026-12-22 周会复盘提炼，剥离一次性待办，只保留跨项目长期管用的原则。配套即用模板见 [Coding 常用 Prompt 模板（即用即复制）](README.md)。
 

@@ -1,6 +1,6 @@
 # 🧰 Coding Prompt Templates (Copy & Paste)
 
-[中文](README.md) · [AI Collaboration & Engineering Principles](PRINCIPLES.en.md)
+[中文](README.md) · [AI Collaboration & Engineering Principles](PRINCIPLES.en.md) · [Elicitation vs. Verification Loops](COMPLEX_TASKS.en.md)
 
 > Personal notes on coding prompts, updated periodically through retrospectives. Synthesized from personal development retrospectives and *10 Prompts I Love Using Most to Direct Coding Agents* (Chinese) — deduplicated and kept in ready-to-copy form.
 

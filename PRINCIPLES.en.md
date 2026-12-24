@@ -1,6 +1,6 @@
 # 📌 AI Collaboration & Engineering Principles
 
-[中文](PRINCIPLES.md) · [Coding Prompt Templates](README.en.md)
+[中文](PRINCIPLES.md) · [Coding Prompt Templates](README.en.md) · [Elicitation vs. Verification Loops](COMPLEX_TASKS.en.md)
 
 > Personal notes, updated periodically through retrospectives. Distilled from the 2026-12-22 weekly retrospective — one-off action items stripped out, keeping only durable cross-project principles. For ready-to-copy templates, see [Coding Prompt Templates (Copy & Paste)](README.en.md).
 
